@@ -5,33 +5,12 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Manipulando DOM</title>
-    <style>
-        body {
-            font-family: Arial, Helvetica, sans-serif;
-        }
-
-        p.chord-table,
-        table {
-            display: inline;
-        }
-
-        table {
-            border-collapse: collapse;
-        }
-
-        td {
-            padding: 5px 0px;
-            width: 10%;
-            height: 20px;
-            text-align: center;
-            border: 1px black solid;
-        }
-    </style>
+    <link rel="stylesheet" href="styles/style.css">
 </head>
 
 <body>
     <h1>Acorde maior</h1>
-    <ul type="I">
+    <ul type="none">
         <li>I Grau</li>
         <li>III Grau</li>
         <li>V Grau</li>
@@ -39,7 +18,7 @@
 
     <h2>Exemplo</h2>
     <p id="scale-c"></p>
-    <p class="chord-table">Acorde de C →
+    <p class="chord-table">Acorde de C →</p>
     <table>
         <tr>
             <td>C</td>
@@ -52,16 +31,16 @@
             <td>V</td>
         </tr>
     </table>
-    </p>
+    
 
     <h2>Veja as notas do Acorde</h2>
     <p class="chord-table">Acorde de <select name="note" id="note" onclick="updateChordTable()"></select>
     </p>
     <table id="customChord">
         <tr>
-            <td class="cellNote"></td>
-            <td class="cellNote"></td>
-            <td class="cellNote"></td>
+            <td class="cellNote">C</td>
+            <td class="cellNote">E</td>
+            <td class="cellNote">G</td>
         </tr>
         <tr>
             <td>I</td>
